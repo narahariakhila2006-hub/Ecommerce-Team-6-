@@ -1,0 +1,17 @@
+{
+  "name": "e-commerce-and-inventory",
+  "version": "1.0.0",
+  "description": "A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application combining a modern online shopping experience with multi-role retail operations, inventory control, supplier procurement, and delivery verification.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  }
+}
